@@ -1,4 +1,4 @@
-# Bluetooth_connect_v3
+# Bluetooth_connect_v5
 
 Новый проект-основание для архитектуры `v4`: одно системное ядро и два runtime-профиля.
 
